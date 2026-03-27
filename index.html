@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Matteo Dev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>Matteo Dev</h2>
+        <div>
+            <button onclick="cambiarPagina('inicio')">Inicio</button>
+            <button onclick="cambiarPagina('about')">Sobre mí</button>
+            <button onclick="cambiarPagina('proyectos')">Proyectos</button>
+            <button onclick="cambiarPagina('contacto')">Contacto</button>
+            <button onclick="toggleDarkMode()">🌙</button>
+        </div>
+    </nav>
+
+    <div id="contenido" class="contenido"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
